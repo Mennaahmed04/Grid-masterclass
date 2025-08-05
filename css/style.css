@@ -1,0 +1,475 @@
+
+
+:root{
+    --Montserrat-font: "Montserrat", sans-serif;
+    --gray-color:rgb(159, 163, 167);
+    --Arvo-font: "Arvo", serif;
+    --dark-color:rgb(51, 51, 51);
+    --Open-Sans-font:"Open Sans", sans-serif;
+    --gray-bg:#F7F8F9;
+    --a-color:rgb(39, 185, 194);
+}
+
+.body{  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: auto auto auto auto;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "iphone iphone learnmore learnmore"
+    "keyboard imac imac icloud"
+    "games ux ux icloud"
+    "twitter popular tv tv";
+    
+}
+/* =================================================================================== */
+.iphone { grid-area: iphone;
+    padding: 35px 35px 0 35px;
+ }
+ .iphone-text{
+    max-width: 32%;
+    padding: 0 0 35px 0;
+ }
+  .iphone-text span{
+    font-family: var(--Montserrat-font);
+    color: var(--gray-color);
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .iphone-text h3{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-family: var(--Arvo-font);
+    color: var(--dark-color);
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 32px;
+  }
+  .iphone-text p{
+    font-family: var(--Open-Sans-font);
+    color: var(--gray-color);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 26px;
+  }
+ .iphone .image {
+    width: 37%;
+    align-self: flex-end;
+    vertical-align: middle;
+    display: inline-block;
+}
+/* ================================================================================ */
+.learnmore { grid-area: learnmore;
+   background-color: var(--gray-bg);
+   padding: 50px 0 50px 0;
+ }
+ .learnmore span{
+    font-family: var(--Montserrat-font);
+    color: var(--gray-color);
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+ .learnmore h2{
+    max-width: 550px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-family: var(--Arvo-font);
+    color: var(--dark-color);
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 60px;
+    text-align: center;
+ }
+ .learnmore a{
+    font-family: var(--Open-Sans-font);
+    color: var(--a-color);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 26px;
+ }
+/* ================================================================================ */
+
+.keyboard { grid-area: keyboard; 
+    background-color: #F05638;
+    padding: 35px 0 35px 0;
+}
+.keyboard img{
+    width: 319px;
+}
+.keyboard h3{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-family: var(--Arvo-font);
+    color: white;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 32px;
+    text-align: center;
+    max-width: 230px;
+  }
+  .keyboard a{
+    font-family: var(--Open-Sans-font);
+    color: rgb(255, 200, 10);
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 26px;
+    letter-spacing: 2.4px;
+    text-decoration: none;
+    text-transform: uppercase;
+ }
+  .keyboard a .arrow{
+    font-family: var(--Open-Sans-font);
+    color: rgb(255, 200, 10);
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+    text-decoration: none;
+    text-transform: uppercase;
+ }
+/* ================================================================================ */
+
+.imac { grid-area: imac;
+    overflow: hidden;
+    padding: 70px 30px 0 30px;
+}
+.imac-left{
+    max-width: 180px;
+}
+.imac-left img{
+   max-width: 480px;
+}
+.imac span{
+    font-family: var(--Montserrat-font);
+    color: var(--gray-color);
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    
+  }
+.imac h3{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-family: var(--Arvo-font);
+    color: var(--dark-color);
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 32px;
+    max-width: 230px;
+  }  
+.imac-right{
+    max-width: 280px;
+}
+.imac p{
+    font-family: var(--Open-Sans-font);
+    color: var(--gray-color);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 26px;
+  }
+  .imac a{
+    font-family: var(--Open-Sans-font);
+    color: var(--a-color);
+    display: inline-block;
+    /* margin-top: 20px; */
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 26px;
+    letter-spacing: 2.4px;
+    text-decoration: none;
+    text-transform: uppercase;
+ }
+ .imac a .arrow{
+    font-family: var(--Open-Sans-font);
+    color: var(--a-color);
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 26px;
+    letter-spacing: 2.4px;
+    text-decoration: none;
+    text-transform: uppercase;
+ }
+/* ================================================================================ */
+
+.icloud { grid-area: icloud;
+    background-color: #8F76BC;
+    overflow: hidden;
+    padding: 30px 5% 70px;
+ }
+ .icloud .circle{
+    background-color: #8166B0;
+    width: 373px;
+    height: 373px;
+    border-radius: 50%;
+ }
+ .icloud .circle img{
+    width: 240px;
+    margin-top: 20px;
+ }
+ .text-block {
+    padding: 2px 13px 1px 30px;
+    color: white;
+    border-radius: 60px;
+    background-color: hsla(0, 0%, 100%, .08);
+    background-image: url(../images/5bc2f42d5a5ed9663e707e7d_Shape.png);
+    background-position: 11px 50%;
+    background-size: 12px;
+    background-repeat: no-repeat;
+    font-family: var(--Open-Sans-font);
+    font-size: 10px;
+    line-height: 23px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+}
+ .icloud .meet{
+    font-family: var(--Montserrat-font);
+    color: white;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .icloud h2{
+    max-width: 550px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-family: var(--Arvo-font);
+    color: white;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 36px;
+    text-align: center;
+ }
+ .icloud p{
+    font-family: var(--Open-Sans-font);
+    color: white;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 26px;
+    text-align: center;
+    width: 80%;
+    max-width: 290px;
+  }
+ .icloud .button {
+    margin-top: 30px;
+    padding: 14px 28px;
+    border-radius: 50px;
+    background-color: #ffc80a;
+    color: #000;
+    font-family: var(--Open-Sans-font);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+/* ================================================================================ */
+
+.games { grid-area: games;
+     padding: 35px 0 35px 0;
+}
+
+.games img{
+    width: 319px;
+}
+.games h3{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-family: var(--Arvo-font);
+    color: var(--dark-color);
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 32px;
+    text-align: center;
+    max-width: 230px;
+  }
+  .games a{
+    font-family: var(--Open-Sans-font);
+    color: var(--a-color);
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 26px;
+    letter-spacing: 2.4px;
+    text-decoration: none;
+    text-transform: uppercase;
+ }
+  .games a .arrow{
+    font-family: var(--Open-Sans-font);
+    color: var(--a-color);
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+    text-decoration: none;
+    text-transform: uppercase;
+ }
+/* ================================================================================ */
+
+.ux { grid-area: ux;
+    background-color: #93B6B7;
+    position: relative;
+    display: flex;
+    padding-top: 30px;
+    flex-direction: column;
+    justify-content: space-between;
+    background-image: url(../images/5bc2f42d5a5ed97dab707e7e_UX.png);
+    background-position: 50% 100%;
+    background-size: 80%;
+    background-repeat: no-repeat;
+    color: #fff;
+    text-align: center;
+}
+.ux .minicaps {
+    position: absolute;
+    left: 30px;
+    top: 20px;
+    padding-right: 10px;
+    padding-left: 10px;
+    border-radius: 5px;
+    background-color: #fa684f;
+    font-size: 8px;
+    line-height: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.ux h3{
+    display: block;
+    max-width: 280px;
+    margin: auto;
+    padding-top: 31px;
+    padding-bottom: 31px;
+    font-family: var(--Arvo-font);
+    color:white;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 32px;
+    text-align: center;
+}
+ .ux img {
+    max-width: 100%;
+    vertical-align: middle;
+    display: inline-block;
+    position: relative;
+    left: -7%;
+    width: 90%;
+}
+/* ================================================================================ */
+
+.twitter { grid-area: twitter; 
+    background-color: #38D5F4;
+}
+.twitt{
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    background-color: #35CFED;
+    padding-right: 34px;
+    padding-left: 34px;
+}
+ .twitter img {
+    max-width: 100%;
+    vertical-align: middle;
+    display: inline-block;
+    overflow: content-box;
+    width: 43.5px;
+}
+.twitter h3{
+    font-family: var(--Arvo-font);
+    color: white;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 32px;
+    text-align: center;
+}
+/* ================================================================================ */
+
+.popular { grid-area: popular;
+    position: relative;
+    padding: 30px;
+}
+.popular .minicaps {
+    position: absolute;
+    top: 20px;
+    padding-right: 10px;
+    padding-left: 10px;
+    border-radius: 5px;
+    background-color: #7BC424;
+    color: white;
+    font-size: 8px;
+    line-height: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.popular h3{
+    display: block;
+    max-width: 280px;
+    margin: auto;
+    padding-top: 31px;
+    padding-bottom: 31px;
+    font-family: var(--Arvo-font);
+    color:var(--dark-color);
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 32px;
+    text-align: center;
+}
+/* ================================================================================ */
+
+.tv { grid-area: tv; 
+    overflow: hidden;
+    padding-right: 5%;
+    padding-left: 5%;
+    background-color: #2c2c2c;
+    color: #fff;
+}
+
+.tv img {
+    max-width: 100%;
+    vertical-align: middle;
+    display: inline-block;
+    position: relative;
+    left: -15%;
+    overflow: content-box;
+    width: 271px;
+}
+.tv h3{
+    width: 34%;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+}
+/* ================================================================================ */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.body > * {
+  max-width: 100%;
+  overflow: hidden;
+}
+html, body{
+    max-width: 100%;
+    overflow-x: hidden;
+}
